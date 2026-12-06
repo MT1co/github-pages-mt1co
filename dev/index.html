@@ -57,6 +57,14 @@ p{margin:0 0 1rem}
 .principles strong{display:block;font-weight:500;font-size:1.05rem}
 .principles span{color:var(--muted);font-size:.95rem}
 .contact p{font-size:1.25rem;margin-bottom:1.4rem}
+.showcase{margin:2.8rem 0 0;display:grid;gap:2.4rem}
+.showcase figure{margin:0}
+.showcase img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.showcase figcaption{margin-top:.8rem;font-size:.95rem;color:var(--muted)}
+.showcase figcaption b{display:block;color:var(--fg);font-weight:500;font-size:1.05rem}
+.demo-link{margin:1.6rem 0 0;font-size:.85rem;color:var(--muted)}
+.demo-link a{color:var(--muted)}
+.demo-link a:hover{color:var(--fg)}
 .links{list-style:none;margin:0;padding:0;display:flex;gap:.8rem;flex-wrap:wrap}
 .links a{display:inline-block;text-decoration:none;border:1px solid var(--fg);padding:.6rem 1.2rem;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,color .2s}
 .links a:hover{background:var(--fg);color:var(--bg)}
@@ -117,6 +125,17 @@ footer a{color:var(--muted)}
         <p>Data audits, KPI frameworks and roadmaps sized for small teams and tight budgets: what to measure, what to build first, and what can wait.</p>
       </div>
     </div>
+    <div class="showcase">
+      <figure>
+        <img src="img/conversational-analytics.webp" alt="A Conversational Analytics chat answering &ldquo;What&rsquo;s my 2nd gift rate for new donors over the past 2 years?&rdquo; with a plain-language summary and a results table by cohort" width="1600" height="928" loading="lazy">
+        <figcaption><b>Speak to your data</b>Ask questions in plain language and get answers straight from your warehouse, with the query and the reasoning shown.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/fundraising-dashboard.webp" alt="A fundraising dashboard with filters for campaign, fund and gift type, totals for gift amount, average gift and record count, and a table of appeals" width="1600" height="854" loading="lazy">
+        <figcaption><b>Dashboards your team will use</b>Gift totals, averages and appeal performance, filterable by campaign, fund and gift type.</figcaption>
+      </figure>
+    </div>
+    <p class="demo-link">Built on synthetic data. <a href="https://datastudio.google.com/reporting/939795ea-a0b9-4c92-8c7e-e14412d3af21" target="_blank" rel="noopener noreferrer">Explore the demo dashboard &rarr;</a></p>
   </section>
 
   <section id="approach">
