@@ -24,6 +24,7 @@ em{font-style:italic}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bg);padding:.6rem 1rem;z-index:200}
 .skip:focus{left:8px;top:8px}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 .label{font:500 .72rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
 .label b{color:var(--accent);font-weight:500}
@@ -143,6 +144,10 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .mail:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .mail:hover svg{transform:translate(3px,-3px)}
 .contact .sub{color:var(--muted);margin:1.6rem auto 0;max-width:44ch}
+.shoots-label{margin-top:2.6rem}
+.shoots{list-style:none;margin:1rem auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;max-width:760px;position:relative}
+.shoots a{display:inline-block;font-size:.88rem;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;transition:background .3s,color .3s,border-color .3s}
+.shoots a:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
 /* footer */
 .site-footer{border-top:1px solid var(--line);padding:1.5rem 0;font-size:.8rem;color:var(--muted);position:relative}
