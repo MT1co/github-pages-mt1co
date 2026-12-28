@@ -56,10 +56,11 @@ p{margin:0 0 1rem}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
 .cols p{color:var(--muted);font-size:.95rem}
 .cols p:last-child{margin-bottom:0}
-.flow{list-style:none;margin:0 0 2rem;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--fg)}
-.flow li{padding:1.1rem 1rem;border-left:1px solid var(--fg);position:relative}
+.flow{list-style:none;counter-reset:step;margin:0 0 2rem;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--fg)}
+.flow li{padding:1.1rem 1rem;border-left:1px solid var(--fg);position:relative;counter-increment:step}
 .flow li:first-child{border-left:0}
 .flow b{display:block;font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.3rem}
+.flow b::before{content:counter(step) ". "}
 .flow span{font-size:.92rem;color:var(--muted);line-height:1.45;display:block}
 .principles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2rem}
 .principles strong{display:block;font-weight:500;font-size:1.05rem}
@@ -140,10 +141,10 @@ footer a{color:var(--muted)}
   <section id="approach">
     <h2>Approach</h2>
     <ol class="flow" aria-label="How data moves from source to decision">
-      <li><b>1. Sources</b><span>Donor CRM, online giving, email, events, GA4</span></li>
-      <li><b>2. Ingest</b><span>Scheduled, automated loads on Cloud Run</span></li>
-      <li><b>3. Warehouse</b><span>BigQuery, cleaned and modelled for reporting</span></li>
-      <li><b>4. Insights</b><span>Dashboards, and the strategy to act on them</span></li>
+      <li><b>Sources</b><span>Donor CRM, online giving, email, events, GA4</span></li>
+      <li><b>Ingest</b><span>Scheduled, automated loads on Cloud Run</span></li>
+      <li><b>Warehouse</b><span>BigQuery, cleaned and modelled for reporting</span></li>
+      <li><b>Insights</b><span>Dashboards, and the strategy to act on them</span></li>
     </ol>
     <ul class="principles">
       <li><strong>Start with the question</strong><span>Agree on the decisions the data must support before building anything.</span></li>
